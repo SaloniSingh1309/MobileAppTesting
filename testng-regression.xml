@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Regression Suite" verbose="2" parallel="classes" thread-count="3">
+
+    <listeners>
+        <listener class-name="com.mobiletest.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Full Regression">
+        <classes>
+            <class name="com.mobiletest.tests.LoginTest"/>
+            <class name="com.mobiletest.tests.HomeTest"/>
+            <class name="com.mobiletest.tests.ProfileTest"/>
+        </classes>
+    </test>
+
+</suite>

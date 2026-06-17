@@ -1,0 +1,29 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.classpath
+*.project
+.settings/
+
+# Reports & Screenshots (generated at runtime)
+reports/
+screenshots/
+logs/
+*.log
+
+# Appium
+appium.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive config — use Jenkins credentials / GitHub Secrets instead
+# Never commit actual tokens
